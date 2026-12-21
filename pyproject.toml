@@ -35,8 +35,8 @@ test = [
     "dbus-fast==5.0.22",
     "habluetooth==7.1.2",
 ]
-lint = ["ruff==0.17.7"]
-typing = ["mypy==2.4.1"]
+lint = ["ruff==0.17.8"]
+typing = ["mypy==2.5.0"]
 dev = [
     { include-group = "test" },
     { include-group = "lint" },
